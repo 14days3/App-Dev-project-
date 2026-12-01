@@ -28,6 +28,7 @@ Partial Class frmMainMenu
         Me.ToolStripMenuItem3 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripMenuItem()
+        Me.MyRegistrationFormToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -42,6 +43,7 @@ Partial Class frmMainMenu
         '
         'Prelims
         '
+        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem})
         Me.Prelims.Name = "Prelims"
         Me.Prelims.Size = New System.Drawing.Size(58, 20)
         Me.Prelims.Text = "Prelims"
@@ -70,6 +72,12 @@ Partial Class frmMainMenu
         Me.ToolStripMenuItem5.Size = New System.Drawing.Size(52, 20)
         Me.ToolStripMenuItem5.Text = "About"
         '
+        'MyRegistrationFormToolStripMenuItem
+        '
+        Me.MyRegistrationFormToolStripMenuItem.Name = "MyRegistrationFormToolStripMenuItem"
+        Me.MyRegistrationFormToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.MyRegistrationFormToolStripMenuItem.Text = "My Registration Form"
+        '
         'frmMainMenu
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -92,4 +100,5 @@ Partial Class frmMainMenu
     Friend WithEvents ToolStripMenuItem3 As ToolStripMenuItem
     Friend WithEvents ToolStripMenuItem4 As ToolStripMenuItem
     Friend WithEvents ToolStripMenuItem5 As ToolStripMenuItem
+    Friend WithEvents MyRegistrationFormToolStripMenuItem As ToolStripMenuItem
 End Class
