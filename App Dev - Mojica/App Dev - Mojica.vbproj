@@ -92,10 +92,22 @@
     <Compile Include="frmDisplayInfo.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmElectricBillCalc.Designer.vb">
+      <DependentUpon>frmElectricBillCalc.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmElectricBillCalc.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmMainMenu.Designer.vb">
       <DependentUpon>frmMainMenu.vb</DependentUpon>
     </Compile>
     <Compile Include="frmMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSpeed.Designer.vb">
+      <DependentUpon>frmSpeed.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSpeed.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
@@ -125,8 +137,14 @@
     <EmbeddedResource Include="frmDisplayInfo.resx">
       <DependentUpon>frmDisplayInfo.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmElectricBillCalc.resx">
+      <DependentUpon>frmElectricBillCalc.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmMainMenu.resx">
       <DependentUpon>frmMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSpeed.resx">
+      <DependentUpon>frmSpeed.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>

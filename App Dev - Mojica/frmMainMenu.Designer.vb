@@ -24,17 +24,22 @@ Partial Class frmMainMenu
     Private Sub InitializeComponent()
         Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
         Me.Prelims = New System.Windows.Forms.ToolStripMenuItem()
+        Me.MyRegistrationFormToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.mnuCalculation = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ElectricBillToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.QuizCalculationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.SpeedCalculationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem2 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem3 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripMenuItem()
-        Me.MyRegistrationFormToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
         '
         'MenuStrip1
         '
-        Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Prelims, Me.ToolStripMenuItem2, Me.ToolStripMenuItem3, Me.ToolStripMenuItem4, Me.ToolStripMenuItem5})
+        Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Prelims, Me.ToolStripMenuItem2, Me.ToolStripMenuItem3, Me.ToolStripMenuItem4, Me.ToolStripMenuItem5, Me.ExitToolStripMenuItem})
         Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
         Me.MenuStrip1.Name = "MenuStrip1"
         Me.MenuStrip1.Size = New System.Drawing.Size(800, 24)
@@ -43,10 +48,40 @@ Partial Class frmMainMenu
         '
         'Prelims
         '
-        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem})
+        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem, Me.mnuCalculation, Me.ElectricBillToolStripMenuItem, Me.QuizCalculationToolStripMenuItem, Me.SpeedCalculationToolStripMenuItem})
         Me.Prelims.Name = "Prelims"
         Me.Prelims.Size = New System.Drawing.Size(58, 20)
         Me.Prelims.Text = "Prelims"
+        '
+        'MyRegistrationFormToolStripMenuItem
+        '
+        Me.MyRegistrationFormToolStripMenuItem.Name = "MyRegistrationFormToolStripMenuItem"
+        Me.MyRegistrationFormToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.MyRegistrationFormToolStripMenuItem.Text = "My Registration Form"
+        '
+        'mnuCalculation
+        '
+        Me.mnuCalculation.Name = "mnuCalculation"
+        Me.mnuCalculation.Size = New System.Drawing.Size(188, 22)
+        Me.mnuCalculation.Text = "calculations"
+        '
+        'ElectricBillToolStripMenuItem
+        '
+        Me.ElectricBillToolStripMenuItem.Name = "ElectricBillToolStripMenuItem"
+        Me.ElectricBillToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.ElectricBillToolStripMenuItem.Text = "electric bill "
+        '
+        'QuizCalculationToolStripMenuItem
+        '
+        Me.QuizCalculationToolStripMenuItem.Name = "QuizCalculationToolStripMenuItem"
+        Me.QuizCalculationToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.QuizCalculationToolStripMenuItem.Text = "quiz calculation"
+        '
+        'SpeedCalculationToolStripMenuItem
+        '
+        Me.SpeedCalculationToolStripMenuItem.Name = "SpeedCalculationToolStripMenuItem"
+        Me.SpeedCalculationToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.SpeedCalculationToolStripMenuItem.Text = "Speed calculation"
         '
         'ToolStripMenuItem2
         '
@@ -72,11 +107,11 @@ Partial Class frmMainMenu
         Me.ToolStripMenuItem5.Size = New System.Drawing.Size(52, 20)
         Me.ToolStripMenuItem5.Text = "About"
         '
-        'MyRegistrationFormToolStripMenuItem
+        'ExitToolStripMenuItem
         '
-        Me.MyRegistrationFormToolStripMenuItem.Name = "MyRegistrationFormToolStripMenuItem"
-        Me.MyRegistrationFormToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
-        Me.MyRegistrationFormToolStripMenuItem.Text = "My Registration Form"
+        Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(38, 20)
+        Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'frmMainMenu
         '
@@ -101,4 +136,9 @@ Partial Class frmMainMenu
     Friend WithEvents ToolStripMenuItem4 As ToolStripMenuItem
     Friend WithEvents ToolStripMenuItem5 As ToolStripMenuItem
     Friend WithEvents MyRegistrationFormToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents mnuCalculation As ToolStripMenuItem
+    Friend WithEvents ElectricBillToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents QuizCalculationToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents SpeedCalculationToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
 End Class

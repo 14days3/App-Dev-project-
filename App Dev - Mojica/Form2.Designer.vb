@@ -42,9 +42,9 @@ Partial Class Form2
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, CType((System.Drawing.FontStyle.Bold Or System.Drawing.FontStyle.Italic), System.Drawing.FontStyle), System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.Location = New System.Drawing.Point(149, 88)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(193, 25)
+        Me.Label1.Size = New System.Drawing.Size(178, 25)
         Me.Label1.TabIndex = 0
-        Me.Label1.Text = "arithmethic n shit"
+        Me.Label1.Text = "arithmethic calc"
         '
         'lblFirstNumber
         '
@@ -138,7 +138,7 @@ Partial Class Form2
         Me.btnAdd.Name = "btnAdd"
         Me.btnAdd.Size = New System.Drawing.Size(320, 302)
         Me.btnAdd.TabIndex = 7
-        Me.btnAdd.Text = "Add"
+        Me.btnAdd.Text = "ADD"
         Me.btnAdd.UseVisualStyleBackColor = True
         '
         'Form2
