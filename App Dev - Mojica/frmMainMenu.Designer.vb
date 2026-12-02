@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmMainMenu
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,7 +20,7 @@ Partial Class frmMainMenu
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
         Me.Prelims = New System.Windows.Forms.ToolStripMenuItem()
@@ -34,6 +34,8 @@ Partial Class frmMainMenu
         Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.GradeApplicationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.CollegeGradeToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -48,7 +50,7 @@ Partial Class frmMainMenu
         '
         'Prelims
         '
-        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem, Me.mnuCalculation, Me.ElectricBillToolStripMenuItem, Me.QuizCalculationToolStripMenuItem, Me.SpeedCalculationToolStripMenuItem})
+        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem, Me.mnuCalculation, Me.ElectricBillToolStripMenuItem, Me.QuizCalculationToolStripMenuItem, Me.SpeedCalculationToolStripMenuItem, Me.GradeApplicationToolStripMenuItem, Me.CollegeGradeToolStripMenuItem})
         Me.Prelims.Name = "Prelims"
         Me.Prelims.Size = New System.Drawing.Size(58, 20)
         Me.Prelims.Text = "Prelims"
@@ -110,8 +112,20 @@ Partial Class frmMainMenu
         'ExitToolStripMenuItem
         '
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(38, 20)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(37, 20)
         Me.ExitToolStripMenuItem.Text = "Exit"
+        '
+        'GradeApplicationToolStripMenuItem
+        '
+        Me.GradeApplicationToolStripMenuItem.Name = "GradeApplicationToolStripMenuItem"
+        Me.GradeApplicationToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.GradeApplicationToolStripMenuItem.Text = "Grade Application"
+        '
+        'CollegeGradeToolStripMenuItem
+        '
+        Me.CollegeGradeToolStripMenuItem.Name = "CollegeGradeToolStripMenuItem"
+        Me.CollegeGradeToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.CollegeGradeToolStripMenuItem.Text = "College Grade"
         '
         'frmMainMenu
         '
@@ -141,4 +155,6 @@ Partial Class frmMainMenu
     Friend WithEvents QuizCalculationToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents SpeedCalculationToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents GradeApplicationToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents CollegeGradeToolStripMenuItem As ToolStripMenuItem
 End Class

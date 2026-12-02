@@ -86,6 +86,12 @@
     <Compile Include="Form2.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmCollegeGradingApplication.Designer.vb">
+      <DependentUpon>frmCollegeGradingApplication.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCollegeGradingApplication.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmDisplayInfo.Designer.vb">
       <DependentUpon>frmDisplayInfo.vb</DependentUpon>
     </Compile>
@@ -96,6 +102,12 @@
       <DependentUpon>frmElectricBillCalc.vb</DependentUpon>
     </Compile>
     <Compile Include="frmElectricBillCalc.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGradeApplication.Designer.vb">
+      <DependentUpon>frmGradeApplication.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmGradeApplication.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmMainMenu.Designer.vb">
@@ -134,11 +146,17 @@
     <EmbeddedResource Include="Form2.resx">
       <DependentUpon>Form2.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmCollegeGradingApplication.resx">
+      <DependentUpon>frmCollegeGradingApplication.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmDisplayInfo.resx">
       <DependentUpon>frmDisplayInfo.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmElectricBillCalc.resx">
       <DependentUpon>frmElectricBillCalc.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGradeApplication.resx">
+      <DependentUpon>frmGradeApplication.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmMainMenu.resx">
       <DependentUpon>frmMainMenu.vb</DependentUpon>

@@ -105,9 +105,9 @@ Partial Class frmSpeed
         Me.lblTime.Font = New System.Drawing.Font("Perpetua", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblTime.Location = New System.Drawing.Point(107, 167)
         Me.lblTime.Name = "lblTime"
-        Me.lblTime.Size = New System.Drawing.Size(43, 18)
+        Me.lblTime.Size = New System.Drawing.Size(65, 18)
         Me.lblTime.TabIndex = 20
-        Me.lblTime.Text = "Time"
+        Me.lblTime.Text = "Time (s)"
         '
         'lblDistance
         '
@@ -115,9 +115,9 @@ Partial Class frmSpeed
         Me.lblDistance.Font = New System.Drawing.Font("Perpetua", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblDistance.Location = New System.Drawing.Point(107, 112)
         Me.lblDistance.Name = "lblDistance"
-        Me.lblDistance.Size = New System.Drawing.Size(69, 18)
+        Me.lblDistance.Size = New System.Drawing.Size(98, 18)
         Me.lblDistance.TabIndex = 19
-        Me.lblDistance.Text = "Distance"
+        Me.lblDistance.Text = "Distance (m)"
         '
         'lblTitle
         '

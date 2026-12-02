@@ -19,4 +19,16 @@
     Private Sub ElectricBillToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ElectricBillToolStripMenuItem.Click
         frmElectricBillCalc.Show()
     End Sub
+
+    Private Sub SpeedCalculationToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SpeedCalculationToolStripMenuItem.Click
+        frmSpeed.Show()
+    End Sub
+
+    Private Sub GradeApplicationToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles GradeApplicationToolStripMenuItem.Click
+        frmGradeApplication.Show()
+    End Sub
+
+    Private Sub CollegeGradeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles CollegeGradeToolStripMenuItem.Click
+        frmCollegeGradingApplication.Show()
+    End Sub
 End Class
