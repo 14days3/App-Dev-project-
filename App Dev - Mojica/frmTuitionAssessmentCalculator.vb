@@ -15,7 +15,7 @@
                 discount = 0
         End Select
 
-        total = (txtTuition.Text) + Val()
+        total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
 
     End Sub
 
@@ -37,5 +37,14 @@
 
     Private Sub cboDiscount_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cboDiscount.SelectedIndexChanged
 
+    End Sub
+
+    Private Sub cboYearLevel_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cboYearLevel.SelectedIndexChanged
+        Select Case cboSchoolYear.SelectedIndex
+            Case 0
+                txtMisc.Text = "5000"
+            Case 1
+                txtMisc.Text = "6500"
+        End Select
     End Sub
 End Class
