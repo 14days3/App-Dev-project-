@@ -50,15 +50,15 @@ Partial Class frmCollegeGradingApplication
         Me.btnCompute = New System.Windows.Forms.Button()
         Me.Button2 = New System.Windows.Forms.Button()
         Me.Panel1 = New System.Windows.Forms.Panel()
-        Me.Label14 = New System.Windows.Forms.Label()
-        Me.Label15 = New System.Windows.Forms.Label()
-        Me.Label16 = New System.Windows.Forms.Label()
-        Me.Label17 = New System.Windows.Forms.Label()
-        Me.Label18 = New System.Windows.Forms.Label()
         Me.lblSubject = New System.Windows.Forms.Label()
+        Me.Label14 = New System.Windows.Forms.Label()
         Me.lblCourse = New System.Windows.Forms.Label()
+        Me.Label18 = New System.Windows.Forms.Label()
         Me.lblStudentName = New System.Windows.Forms.Label()
+        Me.Label15 = New System.Windows.Forms.Label()
         Me.lblStudentNumber = New System.Windows.Forms.Label()
+        Me.Label17 = New System.Windows.Forms.Label()
+        Me.Label16 = New System.Windows.Forms.Label()
         Me.Panel1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -302,6 +302,7 @@ Partial Class frmCollegeGradingApplication
         '
         'Panel1
         '
+        Me.Panel1.BackColor = System.Drawing.SystemColors.ButtonHighlight
         Me.Panel1.Controls.Add(Me.lblSubject)
         Me.Panel1.Controls.Add(Me.Label14)
         Me.Panel1.Controls.Add(Me.lblCourse)
@@ -316,56 +317,6 @@ Partial Class frmCollegeGradingApplication
         Me.Panel1.Size = New System.Drawing.Size(412, 329)
         Me.Panel1.TabIndex = 33
         '
-        'Label14
-        '
-        Me.Label14.AutoSize = True
-        Me.Label14.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label14.Location = New System.Drawing.Point(13, 178)
-        Me.Label14.Name = "Label14"
-        Me.Label14.Size = New System.Drawing.Size(54, 18)
-        Me.Label14.TabIndex = 38
-        Me.Label14.Text = "Subject"
-        '
-        'Label15
-        '
-        Me.Label15.AutoSize = True
-        Me.Label15.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label15.Location = New System.Drawing.Point(13, 138)
-        Me.Label15.Name = "Label15"
-        Me.Label15.Size = New System.Drawing.Size(50, 18)
-        Me.Label15.TabIndex = 37
-        Me.Label15.Text = "Course"
-        '
-        'Label16
-        '
-        Me.Label16.AutoSize = True
-        Me.Label16.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label16.Location = New System.Drawing.Point(13, 96)
-        Me.Label16.Name = "Label16"
-        Me.Label16.Size = New System.Drawing.Size(98, 18)
-        Me.Label16.TabIndex = 36
-        Me.Label16.Text = "Student Name"
-        '
-        'Label17
-        '
-        Me.Label17.AutoSize = True
-        Me.Label17.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label17.Location = New System.Drawing.Point(13, 54)
-        Me.Label17.Name = "Label17"
-        Me.Label17.Size = New System.Drawing.Size(113, 18)
-        Me.Label17.TabIndex = 35
-        Me.Label17.Text = "Student Number"
-        '
-        'Label18
-        '
-        Me.Label18.AutoSize = True
-        Me.Label18.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label18.Location = New System.Drawing.Point(13, 13)
-        Me.Label18.Name = "Label18"
-        Me.Label18.Size = New System.Drawing.Size(161, 18)
-        Me.Label18.TabIndex = 34
-        Me.Label18.Text = "Student Information"
-        '
         'lblSubject
         '
         Me.lblSubject.AutoSize = True
@@ -375,6 +326,16 @@ Partial Class frmCollegeGradingApplication
         Me.lblSubject.Size = New System.Drawing.Size(13, 18)
         Me.lblSubject.TabIndex = 37
         Me.lblSubject.Text = "-"
+        '
+        'Label14
+        '
+        Me.Label14.AutoSize = True
+        Me.Label14.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label14.Location = New System.Drawing.Point(13, 178)
+        Me.Label14.Name = "Label14"
+        Me.Label14.Size = New System.Drawing.Size(54, 18)
+        Me.Label14.TabIndex = 38
+        Me.Label14.Text = "Subject"
         '
         'lblCourse
         '
@@ -386,6 +347,16 @@ Partial Class frmCollegeGradingApplication
         Me.lblCourse.TabIndex = 36
         Me.lblCourse.Text = "-"
         '
+        'Label18
+        '
+        Me.Label18.AutoSize = True
+        Me.Label18.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label18.Location = New System.Drawing.Point(13, 13)
+        Me.Label18.Name = "Label18"
+        Me.Label18.Size = New System.Drawing.Size(161, 18)
+        Me.Label18.TabIndex = 34
+        Me.Label18.Text = "Student Information"
+        '
         'lblStudentName
         '
         Me.lblStudentName.AutoSize = True
@@ -396,6 +367,16 @@ Partial Class frmCollegeGradingApplication
         Me.lblStudentName.TabIndex = 35
         Me.lblStudentName.Text = "-"
         '
+        'Label15
+        '
+        Me.Label15.AutoSize = True
+        Me.Label15.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label15.Location = New System.Drawing.Point(13, 138)
+        Me.Label15.Name = "Label15"
+        Me.Label15.Size = New System.Drawing.Size(50, 18)
+        Me.Label15.TabIndex = 37
+        Me.Label15.Text = "Course"
+        '
         'lblStudentNumber
         '
         Me.lblStudentNumber.AutoSize = True
@@ -405,6 +386,26 @@ Partial Class frmCollegeGradingApplication
         Me.lblStudentNumber.Size = New System.Drawing.Size(13, 18)
         Me.lblStudentNumber.TabIndex = 34
         Me.lblStudentNumber.Text = "-"
+        '
+        'Label17
+        '
+        Me.Label17.AutoSize = True
+        Me.Label17.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label17.Location = New System.Drawing.Point(13, 54)
+        Me.Label17.Name = "Label17"
+        Me.Label17.Size = New System.Drawing.Size(113, 18)
+        Me.Label17.TabIndex = 35
+        Me.Label17.Text = "Student Number"
+        '
+        'Label16
+        '
+        Me.Label16.AutoSize = True
+        Me.Label16.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label16.Location = New System.Drawing.Point(13, 96)
+        Me.Label16.Name = "Label16"
+        Me.Label16.Size = New System.Drawing.Size(98, 18)
+        Me.Label16.TabIndex = 36
+        Me.Label16.Text = "Student Name"
         '
         'frmCollegeGradingApplication
         '

@@ -31,4 +31,8 @@
     Private Sub CollegeGradeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles CollegeGradeToolStripMenuItem.Click
         frmCollegeGradingApplication.Show()
     End Sub
+
+    Private Sub TuitionFeeCalculatorToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles TuitionFeeCalculatorToolStripMenuItem.Click
+        frmTuitionAssessmentCalculator.Show()
+    End Sub
 End Class

@@ -29,13 +29,14 @@ Partial Class frmMainMenu
         Me.ElectricBillToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.QuizCalculationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.SpeedCalculationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.GradeApplicationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.CollegeGradeToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem2 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem3 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.GradeApplicationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.CollegeGradeToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TuitionFeeCalculatorToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -50,7 +51,7 @@ Partial Class frmMainMenu
         '
         'Prelims
         '
-        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem, Me.mnuCalculation, Me.ElectricBillToolStripMenuItem, Me.QuizCalculationToolStripMenuItem, Me.SpeedCalculationToolStripMenuItem, Me.GradeApplicationToolStripMenuItem, Me.CollegeGradeToolStripMenuItem})
+        Me.Prelims.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MyRegistrationFormToolStripMenuItem, Me.mnuCalculation, Me.ElectricBillToolStripMenuItem, Me.QuizCalculationToolStripMenuItem, Me.SpeedCalculationToolStripMenuItem, Me.GradeApplicationToolStripMenuItem, Me.CollegeGradeToolStripMenuItem, Me.TuitionFeeCalculatorToolStripMenuItem})
         Me.Prelims.Name = "Prelims"
         Me.Prelims.Size = New System.Drawing.Size(58, 20)
         Me.Prelims.Text = "Prelims"
@@ -85,6 +86,18 @@ Partial Class frmMainMenu
         Me.SpeedCalculationToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
         Me.SpeedCalculationToolStripMenuItem.Text = "Speed calculation"
         '
+        'GradeApplicationToolStripMenuItem
+        '
+        Me.GradeApplicationToolStripMenuItem.Name = "GradeApplicationToolStripMenuItem"
+        Me.GradeApplicationToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.GradeApplicationToolStripMenuItem.Text = "Grade Application"
+        '
+        'CollegeGradeToolStripMenuItem
+        '
+        Me.CollegeGradeToolStripMenuItem.Name = "CollegeGradeToolStripMenuItem"
+        Me.CollegeGradeToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.CollegeGradeToolStripMenuItem.Text = "College Grade"
+        '
         'ToolStripMenuItem2
         '
         Me.ToolStripMenuItem2.Name = "ToolStripMenuItem2"
@@ -112,20 +125,14 @@ Partial Class frmMainMenu
         'ExitToolStripMenuItem
         '
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(37, 20)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(38, 20)
         Me.ExitToolStripMenuItem.Text = "Exit"
         '
-        'GradeApplicationToolStripMenuItem
+        'TuitionFeeCalculatorToolStripMenuItem
         '
-        Me.GradeApplicationToolStripMenuItem.Name = "GradeApplicationToolStripMenuItem"
-        Me.GradeApplicationToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
-        Me.GradeApplicationToolStripMenuItem.Text = "Grade Application"
-        '
-        'CollegeGradeToolStripMenuItem
-        '
-        Me.CollegeGradeToolStripMenuItem.Name = "CollegeGradeToolStripMenuItem"
-        Me.CollegeGradeToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
-        Me.CollegeGradeToolStripMenuItem.Text = "College Grade"
+        Me.TuitionFeeCalculatorToolStripMenuItem.Name = "TuitionFeeCalculatorToolStripMenuItem"
+        Me.TuitionFeeCalculatorToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.TuitionFeeCalculatorToolStripMenuItem.Text = "Tuition fee calculator"
         '
         'frmMainMenu
         '
@@ -157,4 +164,5 @@ Partial Class frmMainMenu
     Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents GradeApplicationToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CollegeGradeToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents TuitionFeeCalculatorToolStripMenuItem As ToolStripMenuItem
 End Class

@@ -122,6 +122,12 @@
     <Compile Include="frmSpeed.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmTuitionAssessmentCalculator.Designer.vb">
+      <DependentUpon>frmTuitionAssessmentCalculator.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmTuitionAssessmentCalculator.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>
@@ -163,6 +169,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmSpeed.resx">
       <DependentUpon>frmSpeed.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTuitionAssessmentCalculator.resx">
+      <DependentUpon>frmTuitionAssessmentCalculator.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
