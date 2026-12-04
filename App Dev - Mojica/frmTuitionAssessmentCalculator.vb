@@ -60,6 +60,9 @@
     End Sub
 
     Private Sub txtDownpayment_TextChanged(sender As Object, e As EventArgs) Handles txtDownpayment.TextChanged
-
+        Dim balance, Monthly As Double
+        balance = txtTotal.Text - Val(txtDownpayment.Text)
+        Monthly = Val(balance) / 4
+        txtMonthly.Text = Monthly
     End Sub
 End Class
