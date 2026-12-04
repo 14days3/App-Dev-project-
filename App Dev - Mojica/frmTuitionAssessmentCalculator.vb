@@ -2,6 +2,21 @@
     Private Sub btnCompute_Click(sender As Object, e As EventArgs) Handles btnCompute.Click
         txtTuition.Text = Val(txtUnits) * Val(txtRate)
 
+        Dim discount, total As Double
+
+        Select Case cboDiscount.SelectedIndex
+            Case 0
+                discount = Val(txtTuition.Text) * 1
+            Case 1
+                discount = Val(txtTuition.Text) * 0.5
+            Case 2
+                discount = Val(txtTuition.Text) * 0.4
+            Case Else
+                discount = 0
+        End Select
+
+        total = (txtTuition.Text) + Val()
+
     End Sub
 
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
@@ -18,5 +33,9 @@
             Case 2
                 txtRate.Text = "700"
         End Select
+    End Sub
+
+    Private Sub cboDiscount_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cboDiscount.SelectedIndexChanged
+
     End Sub
 End Class
