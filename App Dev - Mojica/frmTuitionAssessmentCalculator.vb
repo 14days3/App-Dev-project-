@@ -17,6 +17,17 @@
 
         total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
 
+        Select Case cboPayment.SelectedIndex
+            Case 0
+                txtOtherFees.Text = Val(txtOtherFees.Text) + 1200
+                total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
+                txtTotal.Text = total.ToString("N2")
+            Case 1
+                txtOtherFees.Text = "0"
+                total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
+                txtTotal.Text = total.ToString("N2")
+
+        End Select
     End Sub
 
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
@@ -46,5 +57,9 @@
             Case 1
                 txtMisc.Text = "6500"
         End Select
+    End Sub
+
+    Private Sub txtDownpayment_TextChanged(sender As Object, e As EventArgs) Handles txtDownpayment.TextChanged
+
     End Sub
 End Class
