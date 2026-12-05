@@ -35,4 +35,8 @@
     Private Sub TuitionFeeCalculatorToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles TuitionFeeCalculatorToolStripMenuItem.Click
         frmTuitionAssessmentCalculator.Show()
     End Sub
+
+    Private Sub QuizCalculationToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles QuizCalculationToolStripMenuItem.Click
+        frmQuizCalculator.Show()
+    End Sub
 End Class

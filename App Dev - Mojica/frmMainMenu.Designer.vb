@@ -31,12 +31,12 @@ Partial Class frmMainMenu
         Me.SpeedCalculationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.GradeApplicationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.CollegeGradeToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TuitionFeeCalculatorToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem2 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem3 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripMenuItem()
         Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TuitionFeeCalculatorToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -98,6 +98,12 @@ Partial Class frmMainMenu
         Me.CollegeGradeToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
         Me.CollegeGradeToolStripMenuItem.Text = "College Grade"
         '
+        'TuitionFeeCalculatorToolStripMenuItem
+        '
+        Me.TuitionFeeCalculatorToolStripMenuItem.Name = "TuitionFeeCalculatorToolStripMenuItem"
+        Me.TuitionFeeCalculatorToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
+        Me.TuitionFeeCalculatorToolStripMenuItem.Text = "Tuition fee calculator"
+        '
         'ToolStripMenuItem2
         '
         Me.ToolStripMenuItem2.Name = "ToolStripMenuItem2"
@@ -125,14 +131,8 @@ Partial Class frmMainMenu
         'ExitToolStripMenuItem
         '
         Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(38, 20)
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(37, 20)
         Me.ExitToolStripMenuItem.Text = "Exit"
-        '
-        'TuitionFeeCalculatorToolStripMenuItem
-        '
-        Me.TuitionFeeCalculatorToolStripMenuItem.Name = "TuitionFeeCalculatorToolStripMenuItem"
-        Me.TuitionFeeCalculatorToolStripMenuItem.Size = New System.Drawing.Size(188, 22)
-        Me.TuitionFeeCalculatorToolStripMenuItem.Text = "Tuition fee calculator"
         '
         'frmMainMenu
         '

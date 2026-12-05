@@ -116,6 +116,12 @@
     <Compile Include="frmMainMenu.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmQuizCalculator.Designer.vb">
+      <DependentUpon>frmQuizCalculator.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuizCalculator.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmSpeed.Designer.vb">
       <DependentUpon>frmSpeed.vb</DependentUpon>
     </Compile>
@@ -166,6 +172,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmMainMenu.resx">
       <DependentUpon>frmMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuizCalculator.resx">
+      <DependentUpon>frmQuizCalculator.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmSpeed.resx">
       <DependentUpon>frmSpeed.vb</DependentUpon>
