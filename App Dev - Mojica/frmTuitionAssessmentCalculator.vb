@@ -31,8 +31,23 @@
     End Sub
 
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
-        cboYearLevel.ResetText()
+        txtStudentNumber.Clear()
+        txtStudentName.Clear()
+        txtRate.Clear()
+        txtUnits.Clear()
+        txtTuition.Clear()
+        txtMisc.Clear()
+        txtLabFees.Clear()
+        txtOtherFees.Clear()
+        txtTotal.Clear()
+        txtDownpayment.Clear()
+        txtMonthly.Clear()
 
+        cboYearLevel.ResetText()
+        cboCourse.ResetText()
+        cboDiscount.ResetText()
+        cboSchoolYear.ResetText()
+        cboPayment.ResetText()
     End Sub
 
     Private Sub cboCourse_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cboCourse.SelectedIndexChanged
