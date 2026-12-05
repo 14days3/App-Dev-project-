@@ -1,6 +1,6 @@
 ﻿Public Class frmTuitionAssessmentCalculator
     Private Sub btnCompute_Click(sender As Object, e As EventArgs) Handles btnCompute.Click
-        txtTuition.Text = Val(txtUnits) * Val(txtRate)
+        txtTuition.Text = Val(txtUnits.Text) * Val(txtRate.Text)
 
         Dim discount, total As Double
 
@@ -15,16 +15,16 @@
                 discount = 0
         End Select
 
-        total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
+        total = (Val(txtTuition.Text) + Val(txtMisc.Text) + Val(txtLabFees.Text) + Val(txtOtherFees.Text)) - discount
 
         Select Case cboPayment.SelectedIndex
             Case 0
                 txtOtherFees.Text = Val(txtOtherFees.Text) + 1200
-                total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
+                total = (Val(txtTuition.Text) + Val(txtMisc.Text) + Val(txtLabFees.Text) + Val(txtOtherFees.Text)) - discount
                 txtTotal.Text = total.ToString("N2")
             Case 1
                 txtOtherFees.Text = "0"
-                total = (Val(txtTuition.Text) + Val(txtMisc) + Val(txtLabFees) + Val(txtOtherFees)) - discount
+                total = (Val(txtTuition.Text) + Val(txtMisc.Text) + Val(txtLabFees.Text) + Val(txtOtherFees.Text)) - discount
                 txtTotal.Text = total.ToString("N2")
 
         End Select
@@ -61,8 +61,8 @@
 
     Private Sub txtDownpayment_TextChanged(sender As Object, e As EventArgs) Handles txtDownpayment.TextChanged
         Dim balance, Monthly As Double
-        balance = txtTotal.Text - Val(txtDownpayment.Text)
-        Monthly = Val(balance) / 4
+        balance = Val(txtTotal.Text) - Val(txtDownpayment.Text)
+        Monthly = balance / 4
         txtMonthly.Text = Monthly
     End Sub
 End Class
