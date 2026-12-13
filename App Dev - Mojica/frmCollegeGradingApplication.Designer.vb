@@ -48,7 +48,7 @@ Partial Class frmCollegeGradingApplication
         Me.lblFinalGradeResult = New System.Windows.Forms.Label()
         Me.lblRemarksResults = New System.Windows.Forms.Label()
         Me.btnCompute = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
+        Me.btnGenerate = New System.Windows.Forms.Button()
         Me.Panel1 = New System.Windows.Forms.Panel()
         Me.lblSubject = New System.Windows.Forms.Label()
         Me.Label14 = New System.Windows.Forms.Label()
@@ -59,6 +59,22 @@ Partial Class frmCollegeGradingApplication
         Me.lblStudentNumber = New System.Windows.Forms.Label()
         Me.Label17 = New System.Windows.Forms.Label()
         Me.Label16 = New System.Windows.Forms.Label()
+        Me.Label19 = New System.Windows.Forms.Label()
+        Me.Label20 = New System.Windows.Forms.Label()
+        Me.Label21 = New System.Windows.Forms.Label()
+        Me.Label22 = New System.Windows.Forms.Label()
+        Me.Label23 = New System.Windows.Forms.Label()
+        Me.lblFinals = New System.Windows.Forms.Label()
+        Me.lblPrefinals = New System.Windows.Forms.Label()
+        Me.lblMidterms = New System.Windows.Forms.Label()
+        Me.lblPrelims = New System.Windows.Forms.Label()
+        Me.lbl29 = New System.Windows.Forms.Label()
+        Me.lbl28 = New System.Windows.Forms.Label()
+        Me.lblRemarks = New System.Windows.Forms.Label()
+        Me.lblFinalGrade = New System.Windows.Forms.Label()
+        Me.btnClear = New System.Windows.Forms.Button()
+        Me.ColorDialog1 = New System.Windows.Forms.ColorDialog()
+        Me.btnClose = New System.Windows.Forms.Button()
         Me.Panel1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -288,21 +304,35 @@ Partial Class frmCollegeGradingApplication
         Me.btnCompute.Name = "btnCompute"
         Me.btnCompute.Size = New System.Drawing.Size(159, 43)
         Me.btnCompute.TabIndex = 31
-        Me.btnCompute.Text = "Button1"
+        Me.btnCompute.Text = "Compute"
         Me.btnCompute.UseVisualStyleBackColor = True
         '
-        'Button2
+        'btnGenerate
         '
-        Me.Button2.Location = New System.Drawing.Point(364, 698)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(159, 43)
-        Me.Button2.TabIndex = 32
-        Me.Button2.Text = "Button2"
-        Me.Button2.UseVisualStyleBackColor = True
+        Me.btnGenerate.Location = New System.Drawing.Point(364, 698)
+        Me.btnGenerate.Name = "btnGenerate"
+        Me.btnGenerate.Size = New System.Drawing.Size(159, 43)
+        Me.btnGenerate.TabIndex = 32
+        Me.btnGenerate.Text = "Generate Class Card"
+        Me.btnGenerate.UseVisualStyleBackColor = True
         '
         'Panel1
         '
         Me.Panel1.BackColor = System.Drawing.SystemColors.ButtonHighlight
+        Me.Panel1.Controls.Add(Me.btnClose)
+        Me.Panel1.Controls.Add(Me.lblRemarks)
+        Me.Panel1.Controls.Add(Me.lblFinalGrade)
+        Me.Panel1.Controls.Add(Me.lbl28)
+        Me.Panel1.Controls.Add(Me.lbl29)
+        Me.Panel1.Controls.Add(Me.lblFinals)
+        Me.Panel1.Controls.Add(Me.lblPrefinals)
+        Me.Panel1.Controls.Add(Me.lblMidterms)
+        Me.Panel1.Controls.Add(Me.lblPrelims)
+        Me.Panel1.Controls.Add(Me.Label23)
+        Me.Panel1.Controls.Add(Me.Label22)
+        Me.Panel1.Controls.Add(Me.Label21)
+        Me.Panel1.Controls.Add(Me.Label20)
+        Me.Panel1.Controls.Add(Me.Label19)
         Me.Panel1.Controls.Add(Me.lblSubject)
         Me.Panel1.Controls.Add(Me.Label14)
         Me.Panel1.Controls.Add(Me.lblCourse)
@@ -312,16 +342,17 @@ Partial Class frmCollegeGradingApplication
         Me.Panel1.Controls.Add(Me.lblStudentNumber)
         Me.Panel1.Controls.Add(Me.Label17)
         Me.Panel1.Controls.Add(Me.Label16)
-        Me.Panel1.Location = New System.Drawing.Point(623, 186)
+        Me.Panel1.Location = New System.Drawing.Point(173, 236)
         Me.Panel1.Name = "Panel1"
         Me.Panel1.Size = New System.Drawing.Size(412, 329)
         Me.Panel1.TabIndex = 33
+        Me.Panel1.Visible = False
         '
         'lblSubject
         '
         Me.lblSubject.AutoSize = True
         Me.lblSubject.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblSubject.Location = New System.Drawing.Point(132, 178)
+        Me.lblSubject.Location = New System.Drawing.Point(132, 132)
         Me.lblSubject.Name = "lblSubject"
         Me.lblSubject.Size = New System.Drawing.Size(13, 18)
         Me.lblSubject.TabIndex = 37
@@ -331,7 +362,7 @@ Partial Class frmCollegeGradingApplication
         '
         Me.Label14.AutoSize = True
         Me.Label14.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label14.Location = New System.Drawing.Point(13, 178)
+        Me.Label14.Location = New System.Drawing.Point(13, 135)
         Me.Label14.Name = "Label14"
         Me.Label14.Size = New System.Drawing.Size(54, 18)
         Me.Label14.TabIndex = 38
@@ -341,7 +372,7 @@ Partial Class frmCollegeGradingApplication
         '
         Me.lblCourse.AutoSize = True
         Me.lblCourse.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblCourse.Location = New System.Drawing.Point(132, 138)
+        Me.lblCourse.Location = New System.Drawing.Point(132, 105)
         Me.lblCourse.Name = "lblCourse"
         Me.lblCourse.Size = New System.Drawing.Size(13, 18)
         Me.lblCourse.TabIndex = 36
@@ -361,7 +392,7 @@ Partial Class frmCollegeGradingApplication
         '
         Me.lblStudentName.AutoSize = True
         Me.lblStudentName.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblStudentName.Location = New System.Drawing.Point(132, 96)
+        Me.lblStudentName.Location = New System.Drawing.Point(132, 79)
         Me.lblStudentName.Name = "lblStudentName"
         Me.lblStudentName.Size = New System.Drawing.Size(13, 18)
         Me.lblStudentName.TabIndex = 35
@@ -371,7 +402,7 @@ Partial Class frmCollegeGradingApplication
         '
         Me.Label15.AutoSize = True
         Me.Label15.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label15.Location = New System.Drawing.Point(13, 138)
+        Me.Label15.Location = New System.Drawing.Point(13, 107)
         Me.Label15.Name = "Label15"
         Me.Label15.Size = New System.Drawing.Size(50, 18)
         Me.Label15.TabIndex = 37
@@ -401,19 +432,174 @@ Partial Class frmCollegeGradingApplication
         '
         Me.Label16.AutoSize = True
         Me.Label16.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label16.Location = New System.Drawing.Point(13, 96)
+        Me.Label16.Location = New System.Drawing.Point(13, 79)
         Me.Label16.Name = "Label16"
         Me.Label16.Size = New System.Drawing.Size(98, 18)
         Me.Label16.TabIndex = 36
         Me.Label16.Text = "Student Name"
         '
+        'Label19
+        '
+        Me.Label19.AutoSize = True
+        Me.Label19.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label19.Location = New System.Drawing.Point(13, 166)
+        Me.Label19.Name = "Label19"
+        Me.Label19.Size = New System.Drawing.Size(110, 18)
+        Me.Label19.TabIndex = 39
+        Me.Label19.Text = "Grade Details"
+        '
+        'Label20
+        '
+        Me.Label20.AutoSize = True
+        Me.Label20.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label20.Location = New System.Drawing.Point(13, 199)
+        Me.Label20.Name = "Label20"
+        Me.Label20.Size = New System.Drawing.Size(58, 18)
+        Me.Label20.TabIndex = 40
+        Me.Label20.Text = "Prelims"
+        '
+        'Label21
+        '
+        Me.Label21.AutoSize = True
+        Me.Label21.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label21.Location = New System.Drawing.Point(13, 228)
+        Me.Label21.Name = "Label21"
+        Me.Label21.Size = New System.Drawing.Size(70, 18)
+        Me.Label21.TabIndex = 41
+        Me.Label21.Text = "Midterms"
+        '
+        'Label22
+        '
+        Me.Label22.AutoSize = True
+        Me.Label22.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label22.Location = New System.Drawing.Point(13, 258)
+        Me.Label22.Name = "Label22"
+        Me.Label22.Size = New System.Drawing.Size(68, 18)
+        Me.Label22.TabIndex = 42
+        Me.Label22.Text = "Prefinals"
+        '
+        'Label23
+        '
+        Me.Label23.AutoSize = True
+        Me.Label23.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label23.Location = New System.Drawing.Point(13, 286)
+        Me.Label23.Name = "Label23"
+        Me.Label23.Size = New System.Drawing.Size(50, 18)
+        Me.Label23.TabIndex = 43
+        Me.Label23.Text = "Finals"
+        '
+        'lblFinals
+        '
+        Me.lblFinals.AutoSize = True
+        Me.lblFinals.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblFinals.Location = New System.Drawing.Point(132, 281)
+        Me.lblFinals.Name = "lblFinals"
+        Me.lblFinals.Size = New System.Drawing.Size(13, 18)
+        Me.lblFinals.TabIndex = 47
+        Me.lblFinals.Text = "-"
+        '
+        'lblPrefinals
+        '
+        Me.lblPrefinals.AutoSize = True
+        Me.lblPrefinals.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblPrefinals.Location = New System.Drawing.Point(132, 254)
+        Me.lblPrefinals.Name = "lblPrefinals"
+        Me.lblPrefinals.Size = New System.Drawing.Size(13, 18)
+        Me.lblPrefinals.TabIndex = 46
+        Me.lblPrefinals.Text = "-"
+        '
+        'lblMidterms
+        '
+        Me.lblMidterms.AutoSize = True
+        Me.lblMidterms.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMidterms.Location = New System.Drawing.Point(132, 228)
+        Me.lblMidterms.Name = "lblMidterms"
+        Me.lblMidterms.Size = New System.Drawing.Size(13, 18)
+        Me.lblMidterms.TabIndex = 45
+        Me.lblMidterms.Text = "-"
+        '
+        'lblPrelims
+        '
+        Me.lblPrelims.AutoSize = True
+        Me.lblPrelims.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblPrelims.Location = New System.Drawing.Point(132, 203)
+        Me.lblPrelims.Name = "lblPrelims"
+        Me.lblPrelims.Size = New System.Drawing.Size(13, 18)
+        Me.lblPrelims.TabIndex = 44
+        Me.lblPrelims.Text = "-"
+        '
+        'lbl29
+        '
+        Me.lbl29.AutoSize = True
+        Me.lbl29.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lbl29.Location = New System.Drawing.Point(217, 254)
+        Me.lbl29.Name = "lbl29"
+        Me.lbl29.Size = New System.Drawing.Size(87, 18)
+        Me.lbl29.TabIndex = 48
+        Me.lbl29.Text = "Final Grade"
+        '
+        'lbl28
+        '
+        Me.lbl28.AutoSize = True
+        Me.lbl28.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lbl28.Location = New System.Drawing.Point(217, 286)
+        Me.lbl28.Name = "lbl28"
+        Me.lbl28.Size = New System.Drawing.Size(64, 18)
+        Me.lbl28.TabIndex = 49
+        Me.lbl28.Text = "Remarks"
+        '
+        'lblRemarks
+        '
+        Me.lblRemarks.AutoSize = True
+        Me.lblRemarks.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblRemarks.Location = New System.Drawing.Point(334, 285)
+        Me.lblRemarks.Name = "lblRemarks"
+        Me.lblRemarks.Size = New System.Drawing.Size(13, 18)
+        Me.lblRemarks.TabIndex = 51
+        Me.lblRemarks.Text = "-"
+        '
+        'lblFinalGrade
+        '
+        Me.lblFinalGrade.AutoSize = True
+        Me.lblFinalGrade.Font = New System.Drawing.Font("Modern No. 20", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblFinalGrade.Location = New System.Drawing.Point(334, 258)
+        Me.lblFinalGrade.Name = "lblFinalGrade"
+        Me.lblFinalGrade.Size = New System.Drawing.Size(13, 18)
+        Me.lblFinalGrade.TabIndex = 50
+        Me.lblFinalGrade.Text = "-"
+        '
+        'btnClear
+        '
+        Me.btnClear.Location = New System.Drawing.Point(557, 698)
+        Me.btnClear.Name = "btnClear"
+        Me.btnClear.Size = New System.Drawing.Size(159, 43)
+        Me.btnClear.TabIndex = 34
+        Me.btnClear.Text = "Clear"
+        Me.btnClear.UseVisualStyleBackColor = True
+        '
+        'ColorDialog1
+        '
+        Me.ColorDialog1.Color = System.Drawing.Color.Red
+        '
+        'btnClose
+        '
+        Me.btnClose.BackColor = System.Drawing.Color.Red
+        Me.btnClose.ForeColor = System.Drawing.SystemColors.ControlLight
+        Me.btnClose.Location = New System.Drawing.Point(371, 4)
+        Me.btnClose.Name = "btnClose"
+        Me.btnClose.Size = New System.Drawing.Size(38, 23)
+        Me.btnClose.TabIndex = 52
+        Me.btnClose.Text = "X"
+        Me.btnClose.UseVisualStyleBackColor = False
+        '
         'frmCollegeGradingApplication
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1200, 823)
+        Me.ClientSize = New System.Drawing.Size(837, 823)
+        Me.Controls.Add(Me.btnClear)
         Me.Controls.Add(Me.Panel1)
-        Me.Controls.Add(Me.Button2)
+        Me.Controls.Add(Me.btnGenerate)
         Me.Controls.Add(Me.btnCompute)
         Me.Controls.Add(Me.lblRemarksResults)
         Me.Controls.Add(Me.lblFinalGradeResult)
@@ -472,7 +658,7 @@ Partial Class frmCollegeGradingApplication
     Friend WithEvents lblFinalGradeResult As Label
     Friend WithEvents lblRemarksResults As Label
     Friend WithEvents btnCompute As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents btnGenerate As Button
     Friend WithEvents Panel1 As Panel
     Friend WithEvents Label14 As Label
     Friend WithEvents Label18 As Label
@@ -483,4 +669,20 @@ Partial Class frmCollegeGradingApplication
     Friend WithEvents lblCourse As Label
     Friend WithEvents lblStudentName As Label
     Friend WithEvents lblStudentNumber As Label
+    Friend WithEvents lbl28 As Label
+    Friend WithEvents lbl29 As Label
+    Friend WithEvents lblFinals As Label
+    Friend WithEvents lblPrefinals As Label
+    Friend WithEvents lblMidterms As Label
+    Friend WithEvents lblPrelims As Label
+    Friend WithEvents Label23 As Label
+    Friend WithEvents Label22 As Label
+    Friend WithEvents Label21 As Label
+    Friend WithEvents Label20 As Label
+    Friend WithEvents Label19 As Label
+    Friend WithEvents lblRemarks As Label
+    Friend WithEvents lblFinalGrade As Label
+    Friend WithEvents btnClear As Button
+    Friend WithEvents ColorDialog1 As ColorDialog
+    Friend WithEvents btnClose As Button
 End Class
