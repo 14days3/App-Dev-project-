@@ -41,7 +41,9 @@ Partial Class frmMainMenu
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Timer1 = New System.Windows.Forms.Timer(Me.components)
         Me.Label2 = New System.Windows.Forms.Label()
+        Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.MenuStrip1.SuspendLayout()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'MenuStrip1
@@ -148,6 +150,9 @@ Partial Class frmMainMenu
         Me.Label1.TabIndex = 1
         Me.Label1.Text = "Label1"
         '
+        'Timer1
+        '
+        '
         'Label2
         '
         Me.Label2.AutoSize = True
@@ -158,11 +163,21 @@ Partial Class frmMainMenu
         Me.Label2.TabIndex = 2
         Me.Label2.Text = "Today is:"
         '
+        'PictureBox1
+        '
+        Me.PictureBox1.BackgroundImage = Global.App_Dev___Mojica.My.Resources.Resources.BxsyxWTE_400x400
+        Me.PictureBox1.Location = New System.Drawing.Point(266, 207)
+        Me.PictureBox1.Name = "PictureBox1"
+        Me.PictureBox1.Size = New System.Drawing.Size(321, 247)
+        Me.PictureBox1.TabIndex = 3
+        Me.PictureBox1.TabStop = False
+        '
         'frmMainMenu
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.PictureBox1)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.MenuStrip1)
@@ -171,6 +186,7 @@ Partial Class frmMainMenu
         Me.Text = "frmMainMenu"
         Me.MenuStrip1.ResumeLayout(False)
         Me.MenuStrip1.PerformLayout()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -194,4 +210,5 @@ Partial Class frmMainMenu
     Friend WithEvents Label1 As Label
     Friend WithEvents Timer1 As Timer
     Friend WithEvents Label2 As Label
+    Friend WithEvents PictureBox1 As PictureBox
 End Class

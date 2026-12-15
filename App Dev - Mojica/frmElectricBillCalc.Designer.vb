@@ -44,11 +44,11 @@ Partial Class frmElectricBillCalc
         '
         Me.lblDescription.AutoSize = True
         Me.lblDescription.Font = New System.Drawing.Font("Perpetua", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblDescription.Location = New System.Drawing.Point(223, 41)
+        Me.lblDescription.Location = New System.Drawing.Point(164, 44)
         Me.lblDescription.Name = "lblDescription"
-        Me.lblDescription.Size = New System.Drawing.Size(283, 18)
+        Me.lblDescription.Size = New System.Drawing.Size(431, 18)
         Me.lblDescription.TabIndex = 0
-        Me.lblDescription.Text = "put your electricity consumption n shit"
+        Me.lblDescription.Text = "put your electricity consumption n stuff then press calculate" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10)
         '
         'FlowLayoutPanel1
         '
@@ -121,7 +121,8 @@ Partial Class frmElectricBillCalc
         'btnCalculate
         '
         Me.btnCalculate.BackColor = System.Drawing.SystemColors.ControlDarkDark
-        Me.btnCalculate.Location = New System.Drawing.Point(63, 376)
+        Me.btnCalculate.ForeColor = System.Drawing.SystemColors.ButtonFace
+        Me.btnCalculate.Location = New System.Drawing.Point(98, 376)
         Me.btnCalculate.Name = "btnCalculate"
         Me.btnCalculate.Size = New System.Drawing.Size(152, 41)
         Me.btnCalculate.TabIndex = 8
@@ -131,7 +132,8 @@ Partial Class frmElectricBillCalc
         'btnClear
         '
         Me.btnClear.BackColor = System.Drawing.SystemColors.ControlDarkDark
-        Me.btnClear.Location = New System.Drawing.Point(255, 376)
+        Me.btnClear.ForeColor = System.Drawing.SystemColors.ButtonFace
+        Me.btnClear.Location = New System.Drawing.Point(290, 376)
         Me.btnClear.Name = "btnClear"
         Me.btnClear.Size = New System.Drawing.Size(152, 41)
         Me.btnClear.TabIndex = 9
@@ -141,7 +143,8 @@ Partial Class frmElectricBillCalc
         'btnExit
         '
         Me.btnExit.BackColor = System.Drawing.SystemColors.ControlDarkDark
-        Me.btnExit.Location = New System.Drawing.Point(443, 376)
+        Me.btnExit.ForeColor = System.Drawing.SystemColors.ButtonFace
+        Me.btnExit.Location = New System.Drawing.Point(478, 376)
         Me.btnExit.Name = "btnExit"
         Me.btnExit.Size = New System.Drawing.Size(152, 41)
         Me.btnExit.TabIndex = 10
