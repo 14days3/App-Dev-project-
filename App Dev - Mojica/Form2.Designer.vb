@@ -42,9 +42,9 @@ Partial Class Form2
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, CType((System.Drawing.FontStyle.Bold Or System.Drawing.FontStyle.Italic), System.Drawing.FontStyle), System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.Location = New System.Drawing.Point(149, 88)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(178, 25)
+        Me.Label1.Size = New System.Drawing.Size(238, 25)
         Me.Label1.TabIndex = 0
-        Me.Label1.Text = "arithmethic calc"
+        Me.Label1.Text = "arithmethic calculator"
         '
         'lblFirstNumber
         '
@@ -96,7 +96,7 @@ Partial Class Form2
         '
         'BtnMultiply
         '
-        Me.BtnMultiply.Location = New System.Drawing.Point(600, 502)
+        Me.BtnMultiply.Location = New System.Drawing.Point(487, 440)
         Me.BtnMultiply.Name = "BtnMultiply"
         Me.BtnMultiply.Size = New System.Drawing.Size(154, 40)
         Me.BtnMultiply.TabIndex = 9
@@ -105,16 +105,16 @@ Partial Class Form2
         '
         'btnDivide
         '
-        Me.btnDivide.Location = New System.Drawing.Point(801, 502)
+        Me.btnDivide.Location = New System.Drawing.Point(487, 514)
         Me.btnDivide.Name = "btnDivide"
-        Me.btnDivide.Size = New System.Drawing.Size(175, 40)
+        Me.btnDivide.Size = New System.Drawing.Size(154, 40)
         Me.btnDivide.TabIndex = 10
         Me.btnDivide.Text = "Divide"
         Me.btnDivide.UseVisualStyleBackColor = True
         '
         'btnClear
         '
-        Me.btnClear.Location = New System.Drawing.Point(1010, 502)
+        Me.btnClear.Location = New System.Drawing.Point(355, 582)
         Me.btnClear.Name = "btnClear"
         Me.btnClear.Size = New System.Drawing.Size(210, 40)
         Me.btnClear.TabIndex = 11
@@ -123,20 +123,18 @@ Partial Class Form2
         '
         'btnSubtract
         '
-        Me.btnSubtract.Image = Global.App_Dev___Mojica.My.Resources.Resources._73bd630a_d1fc_4c4d_93c0_10638916e431
-        Me.btnSubtract.Location = New System.Drawing.Point(302, 418)
+        Me.btnSubtract.Location = New System.Drawing.Point(298, 514)
         Me.btnSubtract.Name = "btnSubtract"
-        Me.btnSubtract.Size = New System.Drawing.Size(205, 188)
+        Me.btnSubtract.Size = New System.Drawing.Size(154, 40)
         Me.btnSubtract.TabIndex = 8
         Me.btnSubtract.Text = "Subtract"
         Me.btnSubtract.UseVisualStyleBackColor = True
         '
         'btnAdd
         '
-        Me.btnAdd.BackgroundImage = Global.App_Dev___Mojica.My.Resources.Resources.BxsyxWTE_400x400
-        Me.btnAdd.Location = New System.Drawing.Point(735, 88)
+        Me.btnAdd.Location = New System.Drawing.Point(302, 441)
         Me.btnAdd.Name = "btnAdd"
-        Me.btnAdd.Size = New System.Drawing.Size(320, 302)
+        Me.btnAdd.Size = New System.Drawing.Size(150, 39)
         Me.btnAdd.TabIndex = 7
         Me.btnAdd.Text = "ADD"
         Me.btnAdd.UseVisualStyleBackColor = True
@@ -145,7 +143,7 @@ Partial Class Form2
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1452, 666)
+        Me.ClientSize = New System.Drawing.Size(779, 666)
         Me.Controls.Add(Me.btnClear)
         Me.Controls.Add(Me.btnDivide)
         Me.Controls.Add(Me.BtnMultiply)
