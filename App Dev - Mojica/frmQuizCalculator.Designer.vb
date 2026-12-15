@@ -28,9 +28,9 @@ Partial Class frmQuizCalculator
         Me.Label4 = New System.Windows.Forms.Label()
         Me.Label5 = New System.Windows.Forms.Label()
         Me.Label6 = New System.Windows.Forms.Label()
-        Me.TextBox1 = New System.Windows.Forms.TextBox()
-        Me.ComboBox1 = New System.Windows.Forms.ComboBox()
-        Me.ComboBox2 = New System.Windows.Forms.ComboBox()
+        Me.txtStudent = New System.Windows.Forms.TextBox()
+        Me.cboCourse = New System.Windows.Forms.ComboBox()
+        Me.cboSubject = New System.Windows.Forms.ComboBox()
         Me.lblScoreResults = New System.Windows.Forms.Label()
         Me.Label8 = New System.Windows.Forms.Label()
         Me.Label9 = New System.Windows.Forms.Label()
@@ -43,6 +43,7 @@ Partial Class frmQuizCalculator
         Me.txtQuiz2 = New System.Windows.Forms.TextBox()
         Me.txtQuiz3 = New System.Windows.Forms.TextBox()
         Me.txtQuiz4 = New System.Windows.Forms.TextBox()
+        Me.btnClear = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'Label1
@@ -105,33 +106,33 @@ Partial Class frmQuizCalculator
         Me.Label6.TabIndex = 5
         Me.Label6.Text = "Subject"
         '
-        'TextBox1
+        'txtStudent
         '
-        Me.TextBox1.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox1.Location = New System.Drawing.Point(238, 173)
-        Me.TextBox1.Name = "TextBox1"
-        Me.TextBox1.Size = New System.Drawing.Size(210, 25)
-        Me.TextBox1.TabIndex = 6
+        Me.txtStudent.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtStudent.Location = New System.Drawing.Point(238, 173)
+        Me.txtStudent.Name = "txtStudent"
+        Me.txtStudent.Size = New System.Drawing.Size(210, 25)
+        Me.txtStudent.TabIndex = 6
         '
-        'ComboBox1
+        'cboCourse
         '
-        Me.ComboBox1.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ComboBox1.FormattingEnabled = True
-        Me.ComboBox1.Items.AddRange(New Object() {"BSIT", "BSCS", "BSHM"})
-        Me.ComboBox1.Location = New System.Drawing.Point(238, 221)
-        Me.ComboBox1.Name = "ComboBox1"
-        Me.ComboBox1.Size = New System.Drawing.Size(180, 28)
-        Me.ComboBox1.TabIndex = 7
+        Me.cboCourse.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cboCourse.FormattingEnabled = True
+        Me.cboCourse.Items.AddRange(New Object() {"BSIT", "BSCS", "BSHM"})
+        Me.cboCourse.Location = New System.Drawing.Point(238, 221)
+        Me.cboCourse.Name = "cboCourse"
+        Me.cboCourse.Size = New System.Drawing.Size(180, 28)
+        Me.cboCourse.TabIndex = 7
         '
-        'ComboBox2
+        'cboSubject
         '
-        Me.ComboBox2.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ComboBox2.FormattingEnabled = True
-        Me.ComboBox2.Items.AddRange(New Object() {"Application Development ", "Emerging Technologies", "Network Security"})
-        Me.ComboBox2.Location = New System.Drawing.Point(238, 261)
-        Me.ComboBox2.Name = "ComboBox2"
-        Me.ComboBox2.Size = New System.Drawing.Size(180, 28)
-        Me.ComboBox2.TabIndex = 8
+        Me.cboSubject.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cboSubject.FormattingEnabled = True
+        Me.cboSubject.Items.AddRange(New Object() {"Application Development ", "Emerging Technologies", "Network Security"})
+        Me.cboSubject.Location = New System.Drawing.Point(238, 261)
+        Me.cboSubject.Name = "cboSubject"
+        Me.cboSubject.Size = New System.Drawing.Size(180, 28)
+        Me.cboSubject.TabIndex = 8
         '
         'lblScoreResults
         '
@@ -245,11 +246,22 @@ Partial Class frmQuizCalculator
         Me.txtQuiz4.Size = New System.Drawing.Size(46, 25)
         Me.txtQuiz4.TabIndex = 20
         '
+        'btnClear
+        '
+        Me.btnClear.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnClear.Location = New System.Drawing.Point(598, 506)
+        Me.btnClear.Name = "btnClear"
+        Me.btnClear.Size = New System.Drawing.Size(148, 51)
+        Me.btnClear.TabIndex = 21
+        Me.btnClear.Text = "Clear"
+        Me.btnClear.UseVisualStyleBackColor = True
+        '
         'frmQuizCalculator
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 601)
+        Me.Controls.Add(Me.btnClear)
         Me.Controls.Add(Me.txtQuiz4)
         Me.Controls.Add(Me.txtQuiz3)
         Me.Controls.Add(Me.txtQuiz2)
@@ -262,9 +274,9 @@ Partial Class frmQuizCalculator
         Me.Controls.Add(Me.Label9)
         Me.Controls.Add(Me.Label8)
         Me.Controls.Add(Me.lblScoreResults)
-        Me.Controls.Add(Me.ComboBox2)
-        Me.Controls.Add(Me.ComboBox1)
-        Me.Controls.Add(Me.TextBox1)
+        Me.Controls.Add(Me.cboSubject)
+        Me.Controls.Add(Me.cboCourse)
+        Me.Controls.Add(Me.txtStudent)
         Me.Controls.Add(Me.Label6)
         Me.Controls.Add(Me.Label5)
         Me.Controls.Add(Me.Label4)
@@ -284,9 +296,9 @@ Partial Class frmQuizCalculator
     Friend WithEvents Label4 As Label
     Friend WithEvents Label5 As Label
     Friend WithEvents Label6 As Label
-    Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents ComboBox1 As ComboBox
-    Friend WithEvents ComboBox2 As ComboBox
+    Friend WithEvents txtStudent As TextBox
+    Friend WithEvents cboCourse As ComboBox
+    Friend WithEvents cboSubject As ComboBox
     Friend WithEvents lblScoreResults As Label
     Friend WithEvents Label8 As Label
     Friend WithEvents Label9 As Label
@@ -299,4 +311,5 @@ Partial Class frmQuizCalculator
     Friend WithEvents txtQuiz2 As TextBox
     Friend WithEvents txtQuiz3 As TextBox
     Friend WithEvents txtQuiz4 As TextBox
+    Friend WithEvents btnClear As Button
 End Class
