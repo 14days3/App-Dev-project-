@@ -22,7 +22,7 @@
                 txtOtherFees.Text = Val(txtOtherFees.Text) + 1200
                 total = (Val(txtTuition.Text) + Val(txtMisc.Text) + Val(txtLabFees.Text) + Val(txtOtherFees.Text)) - discount
                 txtTotal.Text = total.ToString("N2")
-            Case 1
+            Case Else
                 txtOtherFees.Text = "0"
                 total = (Val(txtTuition.Text) + Val(txtMisc.Text) + Val(txtLabFees.Text) + Val(txtOtherFees.Text)) - discount
                 txtTotal.Text = total.ToString("N2")
@@ -79,5 +79,9 @@
         balance = Val(txtTotal.Text) - Val(txtDownpayment.Text)
         Monthly = balance / 4
         txtMonthly.Text = Monthly
+    End Sub
+
+    Private Sub txtOtherFees_TextChanged(sender As Object, e As EventArgs) Handles txtOtherFees.TextChanged
+
     End Sub
 End Class

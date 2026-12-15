@@ -352,7 +352,7 @@ Partial Class frmTuitionAssessmentCalculator
         'cboSchoolYear
         '
         Me.cboSchoolYear.FormattingEnabled = True
-        Me.cboSchoolYear.Items.AddRange(New Object() {"2025-2026 5000", "2026-2027 6500"})
+        Me.cboSchoolYear.Items.AddRange(New Object() {"2025-2026", "2026-2027 "})
         Me.cboSchoolYear.Location = New System.Drawing.Point(158, 234)
         Me.cboSchoolYear.Name = "cboSchoolYear"
         Me.cboSchoolYear.Size = New System.Drawing.Size(176, 21)

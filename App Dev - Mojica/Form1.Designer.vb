@@ -84,7 +84,7 @@ Partial Class Form1
         Me.btnConfirm.Name = "btnConfirm"
         Me.btnConfirm.Size = New System.Drawing.Size(75, 27)
         Me.btnConfirm.TabIndex = 6
-        Me.btnConfirm.Text = "ok po"
+        Me.btnConfirm.Text = "Confirm"
         Me.btnConfirm.UseVisualStyleBackColor = True
         '
         'Form1

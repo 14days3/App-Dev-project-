@@ -5,6 +5,5 @@
         frmDisplayInfo.lblLastName.Text = txtLastName.Text
         frmDisplayInfo.lblFirstName.Text = txtFirstName.Text
         frmDisplayInfo.Show()
-        Form2.Show()
     End Sub
 End Class
